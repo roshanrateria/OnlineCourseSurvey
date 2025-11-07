@@ -1,0 +1,291 @@
+================================================================================
+COMPREHENSIVE ONLINE LEARNING PLATFORM ANALYSIS
+================================================================================
+
+Loading datasets from 4 major platforms...
+✓ Skillshare: 14,250 courses
+✓ edX: 816 courses
+✓ Udemy: 26,256 courses
+✓ Coursera: 1,139 courses
+
+TOTAL COURSES ANALYZED: 42,461
+
+================================================================================
+DATA PREPROCESSING & CLEANING
+================================================================================
+✓ Duration parsing completed
+✓ Student/review counts normalized
+✓ Platform tags added
+
+================================================================================
+PLATFORM OVERVIEW & STATISTICS
+================================================================================
+
+--- SKILLSHARE ---
+Total Courses: 14,250
+Average Duration: 1.60 hours
+Median Duration: 0.98 hours
+Average Students per Course: 2,751
+Median Students per Course: 922
+Total Students Across All Courses: 39,196,660
+Unique Instructors: 4,612
+
+--- EDX ---
+Total Courses: 816
+Unique Institutions: 127
+Unique Subjects: 31
+Unique Levels: 3
+
+--- UDEMY ---
+Total Courses: 26,256
+Average Rating: 4.32/5.0
+Median Rating: 4.40/5.0
+Average Duration: 8.16 hours
+Median Duration: 4.50 hours
+Average Review Count: 1,549
+Median Review Count: 288
+Average Lectures per Course: 68
+Unique Instructors: 10,161
+
+--- COURSERA ---
+Total Courses: 1,139
+Average Rating: 4.68/5.0
+Median Rating: 4.70/5.0
+Average Review Count: 945
+Unique Partners: 180
+
+================================================================================
+TOPIC & SUBJECT ANALYSIS
+================================================================================
+
+--- TOP 15 MOST POPULAR TOPICS ON SKILLSHARE (by total students) ---
+Design               - 1645 courses |    5,588,806 total students |    3,397 avg
+Adobe                -  864 courses |    2,913,856 total students |    3,373 avg
+Illustration         -  671 courses |    2,769,667 total students |    4,128 avg
+Drawing              -  682 courses |    2,652,404 total students |    3,889 avg
+Watercolor           - 1569 courses |    2,472,630 total students |    1,576 avg
+Procreate            -  849 courses |    2,447,064 total students |    2,882 avg
+Photography          -  381 courses |    2,127,627 total students |    5,584 avg
+Illustrator          -  464 courses |    1,524,548 total students |    3,286 avg
+Video                -  394 courses |    1,520,331 total students |    3,859 avg
+Graphic              -  403 courses |    1,485,130 total students |    3,685 avg
+Photoshop            -  500 courses |    1,362,444 total students |    2,725 avg
+Productivity         -  116 courses |    1,275,078 total students |   10,992 avg
+Writing              -  338 courses |    1,017,243 total students |    3,010 avg
+Business             -  313 courses |      791,196 total students |    2,528 avg
+Marketing            -  239 courses |      766,384 total students |    3,207 avg
+
+--- TOP 15 SUBJECTS ON EDX (by courses offered) ---
+Computer Science                         -  187 courses
+Business & Management                    -  135 courses
+Data Analysis & Statistics               -   63 courses
+Engineering                              -   47 courses
+Communication                            -   46 courses
+Economics & Finance                      -   37 courses
+Humanities                               -   36 courses
+Social Sciences                          -   32 courses
+Education & Teacher Training             -   29 courses
+Math                                     -   26 courses
+Medicine                                 -   25 courses
+Language                                 -   21 courses
+Biology & Life Sciences                  -   20 courses
+Environmental Studies                    -   13 courses
+Architecture                             -   12 courses
+
+--- TOP 20 MOST REVIEWED COURSE TOPICS ON UDEMY ---
+Microsoft Excel - Excel from Beginner to Advanced  -  2.0 courses |    816,826 reviews | Rating: 4.70
+The Complete Python Bootcamp From Zero to Hero ... -  1.0 courses |    486,391 reviews | Rating: 4.60
+Microsoft Excel                                    - 21.0 courses |    406,438 reviews | Rating: 4.44
+The Complete 2023 Web Development Bootcamp         -  1.0 courses |    338,555 reviews | Rating: 4.70
+The Web Developer Bootcamp 2023                    -  1.0 courses |    266,527 reviews | Rating: 4.70
+100 Days of Code                                   -  2.0 courses |    251,621 reviews | Rating: 4.75
+Ultimate AWS Certified Solutions Architect Asso... -  1.0 courses |    203,679 reviews | Rating: 4.70
+React - The Complete Guide 2023 (incl. React Ro... -  1.0 courses |    199,663 reviews | Rating: 4.60
+Angular - The Complete Guide (2023 Edition)        -  1.0 courses |    193,878 reviews | Rating: 4.60
+The Complete JavaScript Course 2024                -  1.0 courses |    192,915 reviews | Rating: 4.70
+The Complete SQL Bootcamp                          -  1.0 courses |    190,861 reviews | Rating: 4.70
+Java 17 Masterclass                                -  1.0 courses |    190,038 reviews | Rating: 4.60
+[NEW] Ultimate AWS Certified Cloud Practitioner... -  1.0 courses |    178,781 reviews | Rating: 4.70
+Machine Learning A-Z™                              -  2.0 courses |    177,685 reviews | Rating: 4.20
+The Complete Digital Marketing Course - 12 Cour... -  1.0 courses |    168,616 reviews | Rating: 4.50
+Python for Data Science and Machine Learning Bo... -  1.0 courses |    137,291 reviews | Rating: 4.60
+AZ-900                                             -  9.0 courses |    136,140 reviews | Rating: 4.57
+The Data Science Course                            -  1.0 courses |    132,292 reviews | Rating: 4.60
+Leadership                                         - 12.0 courses |    124,433 reviews | Rating: 4.49
+The Ultimate Drawing Course - Beginner to Advanced -  1.0 courses |    119,999 reviews | Rating: 4.60
+
+--- TOP 10 COURSERA PARTNERS (by courses offered) ---
+Google                                   - 101.0 courses |     95,080 reviews | Rating: 4.77
+IBM                                      - 86.0 courses |    167,642 reviews | Rating: 4.60
+University of Pennsylvania               - 56.0 courses |     23,838 reviews | Rating: 4.66
+DeepLearning.AI                          - 44.0 courses |     45,600 reviews | Rating: 4.70
+University of Michigan                   - 42.0 courses |    101,109 reviews | Rating: 4.68
+University of Colorado Boulder           - 38.0 courses |     14,889 reviews | Rating: 4.53
+Google Cloud                             - 38.0 courses |     52,940 reviews | Rating: 4.59
+University of Illinois at Urbana-Champai - 33.0 courses |     13,220 reviews | Rating: 4.70
+Duke University                          - 26.0 courses |      2,436 reviews | Rating: 4.63
+Johns Hopkins University                 - 26.0 courses |     12,685 reviews | Rating: 4.60
+
+================================================================================
+INSTRUCTOR PERFORMANCE ANALYSIS
+================================================================================
+
+--- TOP 20 SKILLSHARE INSTRUCTORS (by total students) ---
+ 1. Daniel Scott                   -    800,033 students | 32.0 courses | 7.5h avg
+ 2. Cat Coquillette                -    605,485 students | 26.0 courses | 1.9h avg
+ 3. Ali Abdaal                     -    529,471 students | 13.0 courses | 2.2h avg
+ 4. Ellen Lupton                   -    522,081 students | 5.0 courses | 0.7h avg
+ 5. Jordy Vandeput                 -    483,603 students | 19.0 courses | 2.1h avg
+ 6. Thomas Frank                   -    478,623 students | 6.0 courses | 1.2h avg
+ 7. Aaron Draplin                  -    458,524 students | 12.0 courses | 1.2h avg
+ 8. Dale McManus                   -    438,929 students | 8.0 courses | 1.1h avg
+ 9. Peggy Dean                     -    428,093 students | 67.0 courses | 1.0h avg
+10. Brooke Glaser                  -    406,126 students | 14.0 courses | 1.5h avg
+11. Jarom Vogel                    -    385,262 students | 4.0 courses | 1.8h avg
+12. Yasmina Creates                -    361,524 students | 29.0 courses | 0.9h avg
+13. Gabrielle Brickey              -    331,446 students | 17.0 courses | 1.5h avg
+14. Lindsay Marsh                  -    324,989 students | 85.0 courses | 2.0h avg
+15. Jake Bartlett                  -    316,783 students | 36.0 courses | 1.7h avg
+16. Photo Essentials x Justin Bridges -    312,441 students | 4.0 courses | 1.3h avg
+17. Liz Kohler Brown               -    293,257 students | 64.0 courses | 1.4h avg
+18. Sean Dalton                    -    289,102 students | 23.0 courses | 1.2h avg
+19. Brent Eviston                  -    261,347 students | 16.0 courses | 3.0h avg
+20. Rich Armstrong                 -    233,977 students | 26.0 courses | 1.5h avg
+
+--- TOP 20 UDEMY INSTRUCTORS (by total reviews) ---
+ 1. Jose Portilla                            -  1,073,599 reviews | Rating: 4.55 | 36.0 courses
+ 2. Kyle Pew, Office Newb                    -    914,299 reviews | Rating: 4.66 | 14.0 courses
+ 3. Dr. Angela Yu                            -    731,855 reviews | Rating: 4.67 | 6.0 courses
+ 4. 365 Careers                              -    705,229 reviews | Rating: 4.56 | 55.0 courses
+ 5. Stephane Maarek | AWS Certified Cloud Practitioner,Solutions Architect,Developer -    538,901 reviews | Rating: 4.67 | 9.0 courses
+ 6. Academind by Maximilian Schwarzmüller, Maximilian Schwarzmüller -    509,220 reviews | Rating: 4.66 | 24.0 courses
+ 7. Colt Steele                              -    461,821 reviews | Rating: 4.71 | 14.0 courses
+ 8. Stephen Grider                           -    427,271 reviews | Rating: 4.61 | 32.0 courses
+ 9. Maven Analytics, Chris Dutton            -    403,832 reviews | Rating: 4.67 | 8.0 courses
+10. Maximilian Schwarzmüller                 -    370,667 reviews | Rating: 4.60 | 9.0 courses
+11. Jonas Schmedtmann                        -    367,049 reviews | Rating: 4.73 | 6.0 courses
+12. Mosh Hamedani                            -    307,443 reviews | Rating: 4.50 | 20.0 courses
+13. Rahul Shetty                             -    285,562 reviews | Rating: 4.53 | 23.0 courses
+14. Kirill Eremenko, SuperDataScience Team, Ligency Team -    276,390 reviews | Rating: 4.53 | 13.0 courses
+15. Scott Duffy  • 1.000.000+ Students, Software Architect.ca -    260,300 reviews | Rating: 4.51 | 18.0 courses
+16. Mumshad Mannambeth, KodeKloud Training   -    256,353 reviews | Rating: 4.56 | 10.0 courses
+17. Chris Croft                              -    252,845 reviews | Rating: 4.65 | 27.0 courses
+18. Jason Dion • 1 Million+ Enrollments Worldwide, Dion Training Solutions • ATO for ITIL & PRINCE2, Dion Training Solutions • ATO for ITIL & PRINCE2 -    238,329 reviews | Rating: 4.62 | 22.0 courses
+19. Joseph Phillips                          -    236,999 reviews | Rating: 4.54 | 29.0 courses
+20. in28Minutes Official                     -    236,840 reviews | Rating: 4.53 | 24.0 courses
+
+--- TOP 15 EDX INSTITUTIONS (by courses offered) ---
+ 1. Harvard University                                 -  90 courses
+ 2. IBM                                                -  55 courses
+ 3. Delft University of Technology                     -  34 courses
+ 4. Universitat Politècnica de València                -  28 courses
+ 5. The Linux Foundation                               -  24 courses
+ 6. Universidades Anáhuac                              -  19 courses
+ 7. Universidad del Rosario                            -  18 courses
+ 8. The University of Maryland, CollegePark…           -  17 courses
+ 9. The University of Queensland                       -  17 courses
+10. Stanford University                                -  16 courses
+11. The Georgia Institute of Technology                -  16 courses
+12. SDG Academy                                        -  14 courses
+13. Inter-American Development Bank                    -  14 courses
+14. Tecnológico de Monterrey                           -  13 courses
+15. The International Monetary Fund                    -  13 courses
+
+--- TOP 15 COURSERA PARTNERS (by total reviews) ---
+ 1. IBM                                      -    167,642 reviews | Rating: 4.60 | 86.0 courses
+ 2. University of Michigan                   -    101,109 reviews | Rating: 4.68 | 42.0 courses
+ 3. Google                                   -     95,080 reviews | Rating: 4.77 | 101.0 courses
+ 4. Deep Teaching Solutions                  -     88,612 reviews | Rating: 4.85 | 2.0 courses
+ 5. Macquarie University                     -     59,080 reviews | Rating: 4.81 | 8.0 courses
+ 6. Google Cloud                             -     52,940 reviews | Rating: 4.59 | 38.0 courses
+ 7. DeepLearning.AI                          -     45,600 reviews | Rating: 4.70 | 44.0 courses
+ 8. University of California, Irvine         -     30,036 reviews | Rating: 4.68 | 22.0 courses
+ 9. University of Pennsylvania               -     23,838 reviews | Rating: 4.66 | 56.0 courses
+10. University of Washington                 -     19,007 reviews | Rating: 4.70 | 5.0 courses
+11. Imperial College London                  -     18,859 reviews | Rating: 4.69 | 11.0 courses
+12. Rice University                          -     17,928 reviews | Rating: 4.76 | 12.0 courses
+13. University of Colorado Boulder           -     14,889 reviews | Rating: 4.53 | 38.0 courses
+14. University of Illinois at Urbana-Champai -     13,220 reviews | Rating: 4.70 | 33.0 courses
+15. Johns Hopkins University                 -     12,685 reviews | Rating: 4.60 | 26.0 courses
+
+================================================================================
+DURATION & ENGAGEMENT ANALYSIS
+================================================================================
+
+--- SKILLSHARE: Duration vs Student Engagement ---
+0-1 hours       -  7128 courses | Avg Students:    2,582
+1-2 hours       -  4315 courses | Avg Students:    3,032
+2-5 hours       -  2127 courses | Avg Students:    2,535
+5-10 hours      -   497 courses | Avg Students:    2,959
+10+ hours       -   175 courses | Avg Students:    4,759
+
+--- UDEMY: Duration vs Reviews & Ratings ---
+1-2 hours       -  3968 courses | Avg Rating: 4.23 | Avg Reviews:      911
+2-5 hours       -  9022 courses | Avg Rating: 4.30 | Avg Reviews:      949
+5-10 hours      -  6258 courses | Avg Rating: 4.35 | Avg Reviews:    1,377
+10+ hours       -  5847 courses | Avg Rating: 4.41 | Avg Reviews:    3,186
+
+--- UDEMY: Lecture Count Analysis ---
+0-50 lectures      - 14717 courses | Avg Rating: 4.26 | Avg Reviews:      826
+50-100 lectures    -  6375 courses | Avg Rating: 4.36 | Avg Reviews:    1,558
+100-200 lectures   -  3331 courses | Avg Rating: 4.42 | Avg Reviews:    2,375
+200-500 lectures   -  1299 courses | Avg Rating: 4.45 | Avg Reviews:    6,269
+500+ lectures      -   169 courses | Avg Rating: 4.46 | Avg Reviews:   12,649
+
+================================================================================
+RATING DISTRIBUTION ANALYSIS
+================================================================================
+
+--- UDEMY Rating Distribution ---
+4.5-5.0    -   8245 courses (31.40%)
+4.0-4.5    -  12534 courses (47.74%)
+3.5-4.0    -   4014 courses (15.29%)
+3.0-3.5    -   1091 courses ( 4.16%)
+<3.0       -    372 courses ( 1.42%)
+
+--- COURSERA Rating Distribution ---
+4.5-5.0    -    841 courses (73.84%)
+4.0-4.5    -    137 courses (12.03%)
+3.5-4.0    -     11 courses ( 0.97%)
+3.0-3.5    -      2 courses ( 0.18%)
+<3.0       -      2 courses ( 0.18%)
+
+================================================================================
+LEVEL/DIFFICULTY ANALYSIS
+================================================================================
+
+--- EDX Course Levels ---
+Introductory    -  542 courses (66.42%)
+Intermediate    -  242 courses (29.66%)
+Advanced        -   32 courses ( 3.92%)
+
+--- UDEMY Course Levels ---
+All Levels      -  14776 courses (56.28%) | Avg Rating: 4.32 | Avg Reviews:    1,871
+Beginner        -   7471 courses (28.45%) | Avg Rating: 4.32 | Avg Reviews:    1,236
+Intermediate    -   3195 courses (12.17%) | Avg Rating: 4.32 | Avg Reviews:      958
+Expert          -    447 courses ( 1.70%) | Avg Rating: 4.28 | Avg Reviews:      738
+
+--- COURSERA Course Levels ---
+Beginner        -  675 courses (59.26%) | Avg Rating: 4.69
+Intermediate    -  200 courses (17.56%) | Avg Rating: 4.62
+Mixed           -   89 courses ( 7.81%) | Avg Rating: 4.73
+Advanced        -   36 courses ( 3.16%) | Avg Rating: 4.58
+Course          -    2 courses ( 0.18%) | Avg Rating: nan
+Specialization  -    1 courses ( 0.09%) | Avg Rating: nan
+Degree          -    1 courses ( 0.09%) | Avg Rating: nan
+
+================================================================================
+CREATING VISUALIZATIONS
+================================================================================
+✓ Saved: platform_analysis.png
+✓ Saved: detailed_analysis.png
+
+================================================================================
+ANALYSIS COMPLETE!
+================================================================================
+
+Generated Files:
+  • platform_analysis.png - 12 comprehensive charts
+  • detailed_analysis.png - 6 detailed scatter plots and distributions
+
+================================================================================
